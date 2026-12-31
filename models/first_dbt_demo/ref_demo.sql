@@ -1,0 +1,1 @@
+select * from {{ref('first_dbt_demo_sql')}} where id=1
